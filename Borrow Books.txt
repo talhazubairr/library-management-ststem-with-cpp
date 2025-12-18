@@ -1,0 +1,8 @@
+608		Talha			Zubair		10		CHEMISTRY	IMTIIAZ		5
+827		Shawal			Ahmed		1		PF		SAQIB		1
+633		Hamza			Saeed		6		TOQ		KASHIF		1
+4642		Hooria			Saeed		2		DISCRETE	TAHIR		2
+3901		Saddam			Saeed		10		CHEMISTRY	IMTIIAZ		5
+568		talha			asd		1		PF		SAQIB		1
+608		Talha			Zubair		11		STORIES		MUNEEB		1
+608		Talha			Zubair		7		PHYSICS		NEWTON		1

@@ -1,0 +1,11 @@
+1                            PF               SAQIB                   1                  21                   1
+2                      DISCRETE               TAHIR                   2                  10                   2
+3                           ICT             NOUREEN                   1                  14                   3
+4                      CALCULAS               SHELA                   5                   6                   4
+5                       ENGLISH              SARWAT                   4                  18                   5
+6                           TOQ              KASHIF                   1                  19                   5
+7                       PHYSICS              NEWTON                   1                   0                   6
+10                     CHEMISTRY             IMTIIAZ                   5                   0                   7
+8                          URDU               GALIB                   1                   2                   7
+9                           PST             HAMDAAN                   1                   4                   5
+11                       STORIES              MUNEEB                   1                   4                   3
